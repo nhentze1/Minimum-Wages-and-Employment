@@ -11,5 +11,6 @@ Based on this, we formulate three different hypotheses:
 2. Due to greater pricing flexibility, we expect franchise restaurants to adjust product prices more strongly than company-owned restaurants.
 3. Due to greater operational flexibility, we expect franchise restaurants to adjust their operating hours more strongly than company-owned restaurants. 
 
-You can run the notebook without having to save the data on your local harddrive (internet connection required).
+You can run the notebook without having to save the data on your local harddrive (google account and internet connection required).
 Alternatively, you can manually upload the file into the notebook.
+
